@@ -1,0 +1,336 @@
+# PROJECT: CONNECTHUB – FULL-STACK SOCIAL MEDIA PLATFORM
+
+## SECTION 1: PROJECT OVERVIEW
+
+1. Build a complete, modern, responsive social media website named ConnectHub.
+2. The platform should provide functionality similar to Facebook.
+3. Create a professional, attractive, and user-friendly interface.
+4. Develop both frontend and backend functionality.
+5. Use React.js for frontend development.
+6. Use Node.js and Express.js for backend development.
+7. Use MongoDB as the primary database.
+8. Use Mongoose for database management.
+9. Use Tailwind CSS for modern styling.
+10. Make the application fully responsive on desktop, tablet, and mobile devices.
+
+## SECTION 2: FRONTEND DESIGN
+
+11. Create a modern homepage with a professional navigation bar.
+12. Use a clean white background with blue as the primary theme.
+13. Add the ConnectHub logo on the top-left corner.
+14. Add a search bar in the navigation section.
+15. Add Home, Friends, Messages, Notifications, and Profile navigation icons.
+16. Add a profile avatar and dropdown menu.
+17. Create a left sidebar with user profile information.
+18. Add shortcuts for Friends, Groups, Memories, Saved Posts, and Events.
+19. Create a central news feed section.
+20. Create a right sidebar with online friends and suggested connections.
+
+## SECTION 3: USER AUTHENTICATION
+
+21. Create a beautiful login page.
+22. Create a user registration page.
+23. Include full name, email, password, and confirm password fields.
+24. Validate all registration fields.
+25. Implement secure password hashing using bcrypt.
+26. Implement JWT-based authentication.
+27. Create a logout functionality.
+28. Add a remember-me option.
+29. Protect private routes from unauthorized access.
+30. Display meaningful error messages for invalid login credentials.
+
+## SECTION 4: USER PROFILE
+
+31. Allow users to create personal profiles.
+32. Display profile pictures and cover photos.
+33. Allow users to upload and update profile pictures.
+34. Allow users to update their cover photos.
+35. Display the user's name, bio, and location.
+36. Display the user's total friends and posts.
+37. Create an About section.
+38. Create a user's personal timeline.
+39. Allow users to edit their profile information.
+40. Add profile privacy settings.
+
+## SECTION 5: POST CREATION
+
+41. Create a post creation component on the homepage.
+42. Allow users to write text-based posts.
+43. Allow users to upload images.
+44. Allow users to upload videos.
+45. Support multiple images in a single post.
+46. Add an audience selector for public, friends, and private posts.
+47. Add an optional location to posts.
+48. Add an optional feeling or activity to posts.
+49. Allow users to edit their own posts.
+50. Allow users to delete their own posts.
+
+## SECTION 6: NEWS FEED
+
+51. Display posts from friends and followed users.
+52. Display posts in a modern card-based layout.
+53. Show the author's profile picture and name.
+54. Display post creation date and time.
+55. Display post text, images, and videos.
+56. Add Like, Comment, and Share buttons.
+57. Display the total number of likes and comments.
+58. Implement infinite scrolling or pagination.
+59. Show the newest relevant posts first.
+60. Provide a loading animation while fetching posts.
+
+## SECTION 7: LIKE AND REACTION SYSTEM
+
+61. Allow users to like posts.
+62. Allow users to remove their likes.
+63. Prevent duplicate likes from the same user.
+64. Display the total number of likes.
+65. Add reaction options such as Like, Love, Haha, Wow, Sad, and Angry.
+66. Store reactions in the database.
+67. Update reaction counts dynamically.
+68. Display users who reacted to a post.
+69. Implement real-time reaction updates where appropriate.
+70. Make reaction buttons interactive and responsive.
+
+## SECTION 8: COMMENT SYSTEM
+
+71. Allow users to comment on posts.
+72. Display comments below each post.
+73. Show the comment author's profile picture and name.
+74. Allow users to edit their own comments.
+75. Allow users to delete their own comments.
+76. Support replies to comments.
+77. Display the total comment count.
+78. Allow users to like comments.
+79. Update comments without refreshing the page.
+80. Validate empty comments before submission.
+
+## SECTION 9: POST SHARING
+
+81. Allow users to share other users' posts.
+82. Create a share button for every post.
+83. Support sharing with an optional message.
+84. Allow users to share posts with friends.
+85. Display the original author's information.
+86. Maintain a reference to the original post.
+87. Allow users to share posts to their own timeline.
+88. Display the total number of shares.
+89. Prevent invalid or deleted post references.
+90. Implement proper sharing permissions.
+
+## SECTION 10: FRIEND SYSTEM
+
+91. Allow users to search for other users.
+92. Add a Send Friend Request button.
+93. Allow users to accept friend requests.
+94. Allow users to reject friend requests.
+95. Display pending friend requests.
+96. Allow users to remove friends.
+97. Create a My Friends page.
+98. Display mutual friends where available.
+99. Add People You May Know suggestions.
+100. Prevent duplicate friend requests.
+
+## SECTION 11: MESSAGING SYSTEM
+
+101. Create a dedicated messaging page.
+102. Allow users to send private messages.
+103. Use Socket.IO for real-time messaging.
+104. Display conversations in a sidebar.
+105. Display chat messages in chronological order.
+106. Support text messages.
+107. Support image attachments.
+108. Display online and offline status.
+109. Add message timestamps.
+110. Display message delivery and read status.
+
+## SECTION 12: NOTIFICATIONS
+
+111. Create a notification center.
+112. Notify users when someone likes their post.
+113. Notify users when someone comments on their post.
+114. Notify users when someone shares their post.
+115. Notify users about friend requests.
+116. Notify users when friend requests are accepted.
+117. Display unread notification counts.
+118. Allow users to mark notifications as read.
+119. Update notifications in real time.
+120. Allow users to open the related post or profile.
+
+## SECTION 13: SEARCH FUNCTIONALITY
+
+121. Create a global search feature.
+122. Allow users to search by username.
+123. Allow users to search by full name.
+124. Allow users to search for posts.
+125. Display search suggestions.
+126. Add a dedicated search results page.
+127. Organize results into users and posts.
+128. Implement pagination for search results.
+129. Display a helpful message when no results are found.
+130. Make search functionality fast and efficient.
+
+## SECTION 14: STORIES AND SAVED POSTS
+
+131. Create a stories section at the top of the news feed.
+132. Allow users to upload image-based stories.
+133. Allow users to upload video-based stories.
+134. Automatically expire stories after 24 hours.
+135. Allow users to view friends' stories.
+136. Track story views.
+137. Create a Saved Posts section.
+138. Allow users to bookmark posts.
+139. Allow users to remove saved posts.
+140. Display saved posts on a dedicated page.
+
+## SECTION 15: DATABASE DESIGN
+
+141. Create a MongoDB database named connecthub.
+142. Create a User collection.
+143. Create a Post collection.
+144. Create a Comment collection.
+145. Create a Reaction collection.
+146. Create a FriendRequest collection.
+147. Create a Message collection.
+148. Create a Notification collection.
+149. Create a Story collection.
+150. Create a SavedPost collection.
+
+## SECTION 16: BACKEND DEVELOPMENT
+
+151. Organize the backend using a clean MVC architecture.
+152. Create separate models, controllers, routes, and middleware.
+153. Implement RESTful API endpoints.
+154. Create authentication APIs.
+155. Create user profile APIs.
+156. Create post creation, update, and deletion APIs.
+157. Create like and reaction APIs.
+158. Create comment and reply APIs.
+159. Create friend request APIs.
+160. Create messaging and notification APIs.
+
+## SECTION 17: SECURITY AND VALIDATION
+
+161. Validate all incoming API requests.
+162. Sanitize user inputs to prevent injection attacks.
+163. Implement authentication middleware.
+164. Implement role and resource-based authorization.
+165. Prevent users from editing other users' posts.
+166. Prevent users from deleting other users' comments.
+167. Apply rate limiting to sensitive API endpoints.
+168. Configure secure CORS settings.
+169. Store secrets in environment variables.
+170. Never expose passwords or sensitive information through APIs.
+
+## SECTION 18: ADMIN DASHBOARD
+
+171. Create a separate admin dashboard.
+172. Allow authorized administrators to view registered users.
+173. Display total registered users.
+174. Display total posts and comments.
+175. Allow administrators to manage reported content.
+176. Allow administrators to suspend accounts when necessary.
+177. Allow administrators to remove content that violates platform rules.
+178. Display basic platform statistics.
+179. Protect all admin routes with role-based authorization.
+180. Create a clean and professional admin interface.
+
+## SECTION 19: PERFORMANCE AND RESPONSIVENESS
+
+181. Optimize images before uploading where practical.
+182. Use lazy loading for images.
+183. Add pagination to large database queries.
+184. Create reusable React components.
+185. Use efficient database queries and indexes.
+186. Add proper error handling throughout the application.
+187. Make all pages responsive.
+188. Ensure buttons, forms, menus, and navigation work correctly.
+189. Test frontend and backend integration thoroughly.
+190. Avoid placeholder functionality in the final implementation.
+
+## SECTION 20: FINAL DEVELOPMENT REQUIREMENTS
+
+191. Create a professional project folder structure.
+192. Provide complete frontend source code.
+193. Provide complete backend source code.
+194. Provide MongoDB database schemas and relationships.
+195. Create a .env.example file with required environment variables.
+196. Provide installation and setup instructions.
+197. Include sample seed data for testing.
+198. Test all major user workflows and fix errors.
+199. Ensure the application runs locally without missing dependencies.
+200. Build ConnectHub as a fully functional, production-minded social media platform with a polished user experience.
+
+
+
+
+3. Expected project folder structure
+Ask Antigravity to follow this structure:
+
+
+ConnectHub/
+│
+├── frontend/
+│   ├── public/
+│   └── src/
+│       ├── assets/
+│       ├── components/
+│       ├── pages/
+│       ├── layouts/
+│       ├── context/
+│       ├── hooks/
+│       ├── services/
+│       ├── utils/
+│       ├── App.jsx
+│       └── main.jsx
+│
+├── backend/
+│   ├── config/
+│   ├── controllers/
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   ├── services/
+│   ├── utils/
+│   ├── server.js
+│   └── .env.example
+│
+├── README.md
+└── package.json
+
+
+4. Expected website pages
+
+1. Login / Signup
+Secure user authentication.
+
+2. Home Feed
+Create posts and interact with users.
+
+3. User Profile
+Profile information, friends and timeline.
+
+
+
+
+
+
+
+
+
+
+4. Messenger
+Real-time private conversations.
+
+5. Important instructions when using Antigravity
+Don't ask Antigravity to generate the entire application without checking the result.
+
+Follow this development order:
+1. Generate the frontend UI and responsive layouts.
+2. Develop the MongoDB database schemas.
+3. Build the Node.js and Express.js backend.
+4. Connect the frontend with backend APIs.
+5. Implement authentication.
+6. Implement posts, comments, likes and sharing.
+7. Implement friends, notifications and messaging.
+8. Test all functionalities and fix errors.
+My recommendation: First concentrate on the essential features: Login, Signup, Profile, Create Post, Like, Comment, Share and Friend Requests. Once these work correctly, develop Stories, Messaging and Notifications.
